@@ -1,0 +1,8 @@
+[submodule "LMS-Common"]
+	path = LMS-Common
+	url = https://github.com/AkhBusiness/LMS-Common.git
+	branch = main
+[submodule "MicMask"]
+	path = MicMask
+	url = https://github.com/AkhBusiness/MicMask.git
+	branch = main
